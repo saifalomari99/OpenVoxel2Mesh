@@ -1,0 +1,9 @@
+nibabel
+numpy
+scipy
+scikit-image
+trimesh
+pillow
+pyvista
+pyacvd
+PyQt6
