@@ -1,14 +1,14 @@
-# Voxel2Mesh
+# OpenVoxel2Mesh
 
 **Template-free MRI segmentation to 3D surface mesh pipeline**
 
-Voxel2Mesh converts 3D MRI segmentation masks (`.nii`, `.nii.gz`, `.mgz`) into smooth, watertight triangular surface meshes — no anatomical templates required. It supports multiple mesh generation paths, optional smoothing and remeshing, and ships with a desktop GUI and a CLI.
+OpenVoxel2Mesh converts 3D MRI segmentation masks (`.nii`, `.nii.gz`, `.mgz`) into smooth, watertight triangular surface meshes — no anatomical templates required. It supports multiple mesh generation paths, optional smoothing and remeshing, and ships with a desktop GUI and a CLI.
 
 Developed as a course project for ECE 278A — Digital Image Processing at the **University of California, Santa Barbara**.
 
 **Team:** Saif Alomari · Rohan Koshy · Zeiler Randall-Reed · Wenhui Xi
 
-![Voxel2Mesh — reconstructed brain surface meshes](figures/brain_image_3D.png)
+![OpenVoxel2Mesh — reconstructed brain surface meshes](figures/brain_image_3D.png)
 
 ---
 
@@ -51,12 +51,12 @@ Developed as a course project for ECE 278A — Digital Image Processing at the *
 
 **Option A — Git:**
 ```bash
-git clone https://github.com/SaifAlomari/OpenVoxel2Mesh.git
+git clone https://github.com/saifalomari99/OpenVoxel2Mesh.git
 cd OpenVoxel2Mesh
 ```
 
 **Option B — ZIP download:**
-Click **Code → Download ZIP** on the [GitHub page](https://github.com/SaifAlomari/OpenVoxel2Mesh), extract it, and open a terminal in the extracted folder.
+Click **Code → Download ZIP** on the [GitHub page](https://github.com/saifalomari99/OpenVoxel2Mesh), extract it, and open a terminal in the extracted folder.
 
 ### 2. Create a virtual environment
 
@@ -225,7 +225,7 @@ OASIS-TRT-20 DKT31 CMA files are automatically recognized and their outputs are 
 ## Project Structure
 
 ```text
-Voxel2Mesh/
+OpenVoxel2Mesh/
 ├── README.md
 ├── requirements.txt
 ├── run_gui.py
